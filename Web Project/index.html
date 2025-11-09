@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>BookVerse</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to My Online Bookstore</h2>
+      <p>Explore a wide collection of books from various genres and authors. 
+      Filter by genre or author to find your next favorite read!</p>
+    </section>
+
+    <section class="filters">
+      <label for="genreFilter">Genre:</label>
+      <select id="genreFilter">
+        <option value="all">All</option>
+        <option value="fiction">Fiction</option>
+        <option value="non-fiction">Non-Fiction</option>
+        <option value="fantasy">Fantasy</option>
+        <option value="science">Science</option>
+      </select>
+
+      <label for="authorFilter">Author:</label>
+      <input type="text" id="authorFilter" placeholder="Search author...">
+    </section>
+
+    <section id="bookList" class="book-list"></section>
+
+    <section>
+      <h2>Book Categories</h2>
+      <table>
+        <tr>
+          <th>Genre</th>
+          <th>Top Author</th>
+          <th>Example Book</th>
+        </tr>
+        <tr><td>Fiction</td><td>F. Scott Fitzgerald</td><td>The Great Gatsby</td></tr>
+        <tr><td>Science</td><td>Stephen Hawking</td><td>A Brief History of Time</td></tr>
+        <tr><td>Fantasy</td><td>J.K. Rowling</td><td>Harry Potter</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bookstore. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
